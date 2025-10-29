@@ -56,7 +56,7 @@ Sorted by definitions in main.scm.
 | TRUTH1 | Body Harvest | Unverified |
 | TRUTH2 | Are you going to San Fierro? | Unverified |
 | BCESAR4 | Wu Zi Mu / Farewell, My Love... | Unverified |
-| GARAG1 | Wear Flowers In Your Hair | Unverified |
+| GARAG1 | Wear Flowers In Your Hair | $\color{Red}{\textsf{Crashes}}$ |
 | DECON | Deconstruction | Unverified |
 | SCRASH3 | 555 WE TIP | Unverified |
 | SCRASH2 | Snail Trail | Unverified |
