@@ -59,10 +59,10 @@ Sorted by definitions in main.scm.
 | GARAG1 | Wear Flowers In Your Hair | $\color{Red}{\textsf{Crashes}}$ |
 | DECON | Deconstruction | Unverified |
 | SCRASH3 | 555 WE TIP | Unverified |
-| SCRASH2 | Snail Trail | Unverified |
+| SCRASH2 | Snail Trail | $\color{Pink}{\textsf{Soft locks}}$ |
 | WUZI1 | Mountain Cloud Boys | Unverified |
-| FARLIE4 | Ran Fa Li | Unverified |
-| DRIV6 | Lure | Unverified |
+| FARLIE4 | Ran Fa Li | $\color{Orange}{\textsf{Major issues}}$ |
+| DRIV6 | Lure | $\color{Cyan}{\textsf{Minor issues}}$ |
 | WUZI2 | Amphibious Assault | Unverified |
 | WUZI5 | The Da Nang Thang | Unverified |
 | SYN1 | Photo Opportunity | Unverified |
@@ -71,9 +71,9 @@ Sorted by definitions in main.scm.
 | SYND4 | Ice Cold Killa | Unverified |
 | SYN6 | Toreno's Last Flight | Unverified |
 | SYN7 | Yay Ka-Boom-Boom | Unverified |
-| SYN5 | Pier 69 | Unverified |
+| SYN5 | Pier 69 | $\color{Pink}{\textsf{Soft locks}}$ |
 | DRIV2 | T-Bone Mendez | Unverified |
-| DRIV3 | Mike Toreno | Unverified |
+| DRIV3 | Mike Toreno | $\color{Pink}{\textsf{Soft locks}}$ |
 | STEAL1 | Zeroing In | Unverified |
 | STEAL2 | Test Drive | Unverified |
 | STEAL4 | Customs Fast Track | Unverified |
@@ -82,17 +82,17 @@ Sorted by definitions in main.scm.
 | ZERO1 | Air Raid | Unverified |
 | ZERO2 | Supply Lines... | Unverified |
 | ZERO4 | New Model Army | Unverified |
-| TORENO1 | Monster | Unverified |
+| TORENO1 | Monster | $\color{Cyan}{\textsf{Minor issues}}$ |
 | TORENO2 | Highjack | Unverified |
 | DES3 | Interdiction | Unverified |
 | DESERT4 | Verdant Meadows | Unverified |
 | DESERT6 | N.O.E. | $\color{Cyan}{\textsf{Minor issues}}$ |
-| DESERT9 | Stowaway | Unverified |
+| DESERT9 | Stowaway | $\color{Red}{\textsf{Crashes}}$ |
 | MAF4 | Black Project | $\color{Pink}{\textsf{Soft locks}}$ |
 | DES10 | Green Goo | Unverified |
 | DESERT5 | Learning to Fly | Unverified |
 | CASINO1 | Fender Ketchup | Unverified |
-| CASINO2 | Explosive Situation | Unverified |
+| CASINO2 | Explosive Situation | $\color{Pink}{\textsf{Soft locks}}$ |
 | CASINO3 | You've Had Your Chips | Unverified |
 | CASINO7 | Fish in a Barrel | Unverified |
 | CASINO4 | Don Peyote | $\color{Pink}{\textsf{Soft locks}}$ |
