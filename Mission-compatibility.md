@@ -7,6 +7,7 @@ Sorted from worst to best status.
 | :------- | :--------- |
 | $\color{Red}{\textsf{Crashes}}$| Unplayable as mission consistently crashes. |
 | $\color{Pink}{\textsf{Soft locks}}$| Mission consistently soft locks (unable to progress). |
+| $\color{Purple}{\textsf{Failure state}}$| Mission consistently results in a "mission failed" state. |
 | $\color{Orange}{\textsf{Major issues}}$| Mission is playable but has major issues. |
 | $\color{Cyan}{\textsf{Minor issues}}$| Mission is playable but has minor issues. |
 | $\color{Green}{\textsf{Playable}}$| Mission is fully playable. |
