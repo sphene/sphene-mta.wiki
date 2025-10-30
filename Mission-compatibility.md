@@ -18,7 +18,7 @@ Sorted by definitions in main.scm.
 
 | Mission label | Mission | Status |
 | :------- | :--------- | -------: |
-| INTRO | [Intro](Mission%3A-Intro) | $\color{Cyan}{\textsf{Minor issues}}$ |
+| INTRO | [Intro](Mission%3A-Intro) | $\color{Orange}{\textsf{Major issues}}$ |
 | INTRO1 | Big Smoke / Sweet & Kendl | $\color{Pink}{\textsf{Soft locks}}$ |
 | INTRO2 | Ryder | Unverified |
 | SWEET1 | Tagging Up Turf | Unverified |
