@@ -56,7 +56,7 @@ Sorted by definitions in main.scm.
 | CATCUT | King in Exile | Unverified |
 | TRUTH1 | Body Harvest | $\color{Pink}{\textsf{Soft locks}}$ |
 | TRUTH2 | Are you going to San Fierro? | Unverified |
-| BCESAR4 | Wu Zi Mu / Farewell, My Love... | Unverified |
+| BCESAR4 | Wu Zi Mu / Farewell, My Love... | $\color{Pink}{\textsf{Soft locks}}$ |
 | GARAG1 | Wear Flowers In Your Hair | $\color{Red}{\textsf{Crashes}}$ |
 | DECON | Deconstruction | Unverified |
 | SCRASH3 | 555 WE TIP | Unverified |
