@@ -54,7 +54,7 @@ Sorted by definitions in main.scm.
 | CAT3 | Tanker Commander | Unverified |
 | CAT4 | Against All Odds | Unverified |
 | CATCUT | King in Exile | Unverified |
-| TRUTH1 | Body Harvest | Unverified |
+| TRUTH1 | Body Harvest | $\color{Pink}{\textsf{Soft locks}}$ |
 | TRUTH2 | Are you going to San Fierro? | Unverified |
 | BCESAR4 | Wu Zi Mu / Farewell, My Love... | Unverified |
 | GARAG1 | Wear Flowers In Your Hair | $\color{Red}{\textsf{Crashes}}$ |
