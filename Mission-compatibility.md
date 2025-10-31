@@ -19,15 +19,15 @@ Sorted by definitions in main.scm.
 | Mission label | Mission | Status |
 | :------- | :--------- | -------: |
 | INTRO | [Intro](Mission%3A-Intro) | $\color{Cyan}{\textsf{Minor issues}}$ |
-| INTRO1 | Big Smoke / Sweet & Kendl | $\color{Pink}{\textsf{Soft locks}}$ |
-| INTRO2 | Ryder | Unverified |
-| SWEET1 | Tagging Up Turf | Unverified |
-| SWEET1B | Cleaning The Hood | Unverified |
-| SWEET3 | Drive-Thru | Unverified |
-| SWEET2 | Nines And AK's | Unverified |
-| SWEET4 | Drive-By | Unverified |
-| HOODS5 | Sweet's Girl | Unverified |
-| SWEET6 | Cesar Vialpando | Unverified |
+| INTRO1 | Big Smoke / Sweet & Kendl | $\color{Orange}{\textsf{Major issues}}$ |
+| INTRO2 | Ryder | $\color{Purple}{\textsf{Failure state}}$ |
+| SWEET1 | Tagging Up Turf | $\color{Red}{\textsf{Crashes}}$ |
+| SWEET1B | Cleaning The Hood | $\color{Pink}{\textsf{Soft locks}}$ |
+| SWEET3 | Drive-Thru | $\color{Pink}{\textsf{Soft locks}}$ |
+| SWEET2 | Nines And AK's | $\color{Red}{\textsf{Crashes}}$ |
+| SWEET4 | Drive-By | $\color{Pink}{\textsf{Soft locks}}$ |
+| HOODS5 | Sweet's Girl | $\color{Red}{\textsf{Crashes}}$ |
+| SWEET6 | Cesar Vialpando | $\color{Red}{\textsf{Crashes}}$ |
 | SWEET7 | Los Sepulcros | Unverified |
 | CRASH4 | Doberman | Unverified |
 | CRASH1 | Burning Desire | Unverified |
