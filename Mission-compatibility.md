@@ -63,7 +63,7 @@ Sorted by definitions in main.scm.
 | SCRASH2 | Snail Trail | $\color{Pink}{\textsf{Soft locks}}$ |
 | WUZI1 | Mountain Cloud Boys | Unverified |
 | FARLIE4 | Ran Fa Li | $\color{Orange}{\textsf{Major issues}}$ |
-| DRIV6 | Lure | $\color{Cyan}{\textsf{Minor issues}}$ |
+| DRIV6 | Lure | $\color{Orange}{\textsf{Major issues}}$ |
 | WUZI2 | Amphibious Assault | Unverified |
 | WUZI5 | The Da Nang Thang | Unverified |
 | SYN1 | Photo Opportunity | Unverified |
@@ -80,7 +80,7 @@ Sorted by definitions in main.scm.
 | STEAL4 | Customs Fast Track | Unverified |
 | STEAL5 | Puncture Wounds | Unverified |
 | DSKOOL | Back to School | Unverified |
-| ZERO1 | Air Raid | Unverified |
+| ZERO1 | Air Raid | $\color{Orange}{\textsf{Major issues}}$ |
 | ZERO2 | Supply Lines... | Unverified |
 | ZERO4 | New Model Army | Unverified |
 | TORENO1 | Monster | $\color{Cyan}{\textsf{Minor issues}}$ |
