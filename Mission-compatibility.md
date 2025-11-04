@@ -115,7 +115,7 @@ Sorted by definitions in main.scm.
 | MANSIO3 | Home Coming | Unverified |
 | MANSON5 | Cut Throat Business | Unverified |
 | GROVE1 | Beat Down on B Dup | Unverified |
-| GROVE2 | Grove 4 Life | Unverified |
+| GROVE2 | Grove 4 Life | $\color{Orange}{\textsf{Major issues}}$ |
 | RIOT1 | Riot | Unverified |
 | RIOT2 | Los Desperados | Unverified |
 | FINALEA | End Of The Line (1) | Unverified |
